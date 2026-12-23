@@ -1,8 +1,8 @@
 @startuml
 left to right direction
-actor Ahmed
+actor Ahmed1
 
 usecase "eats" as UC1
 
-Ahmed--> UC1
+Ahmed1--> UC1
 @enduml
