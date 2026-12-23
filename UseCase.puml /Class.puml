@@ -1,0 +1,8 @@
+@startuml
+left to right direction
+actor Ahmed
+
+usecase "eats" as UC1
+
+Ahmed--> UC1
+@enduml
